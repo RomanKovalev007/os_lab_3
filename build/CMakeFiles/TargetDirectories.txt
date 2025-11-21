@@ -1,5 +1,0 @@
-/home/roman/prog/inst/os_lab_3/build/CMakeFiles/run.dir
-/home/roman/prog/inst/os_lab_3/build/CMakeFiles/child1.dir
-/home/roman/prog/inst/os_lab_3/build/CMakeFiles/child2.dir
-/home/roman/prog/inst/os_lab_3/build/CMakeFiles/edit_cache.dir
-/home/roman/prog/inst/os_lab_3/build/CMakeFiles/rebuild_cache.dir
