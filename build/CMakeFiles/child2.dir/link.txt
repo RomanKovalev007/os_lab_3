@@ -1,0 +1,1 @@
+/usr/bin/cc CMakeFiles/child2.dir/src/child2.c.o -o child2 
